@@ -51,6 +51,7 @@
         "description": "Get your API key from https://dash.shrutibots.in",
         "value": "",
         "required": true
+      }, 
       "HEROKU_API_KEY": {
         "description": "Your Heroku account's API key",
         "value": "",
